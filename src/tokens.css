@@ -1,0 +1,125 @@
+@theme {
+  /* Typography */
+  --font-sans: "Rubik", ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
+
+  /* Warm bone canvas (light base) */
+  --color-paper: #f2ede3;
+  --color-surface: #f8f3ea;
+  --color-surface-card: #fbf8f2;
+  --color-surface-raised: #eae3d6;
+  --color-surface-well: #e4dccd;
+
+  /* Three text roles on bone */
+  --color-ink: #17140f;
+  --color-secondary: #514a3f;
+  --color-muted: #6b6256;
+
+  /* Hairlines */
+  --color-line: rgba(23, 20, 15, 0.12);
+  --color-line-strong: rgba(23, 20, 15, 0.22);
+
+  /* Brand accent and signal tones */
+  --color-primary: #f04b2b;
+  --color-primary-hover: #ff5a38;
+  --color-primary-soft: rgba(240, 75, 43, 0.12);
+  --color-accent: #b8351c;
+
+  --color-signal-amber: #a86a12;
+  --color-signal-amber-soft: rgba(229, 169, 60, 0.18);
+
+  --color-signal-green: #237a55;
+  --color-signal-green-soft: rgba(76, 195, 138, 0.18);
+
+  --color-brand: var(--color-primary);
+
+  /* 4px spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  --space-shell-x: 24px;
+  --space-shell-x-mobile: 16px;
+  --container-max: 1240px;
+
+  /* Vertical rhythm */
+  --section-pad-y: clamp(56px, 7vw, 104px);
+  --section-pad-y-lg: clamp(64px, 8vw, 112px);
+
+  /* Type scale */
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+
+  /* Display and heading scale */
+  --text-display: clamp(2.75rem, 7.2vw, 6.5rem);
+  --text-display-mobile: clamp(2.25rem, 10vw, 4.6rem);
+  --text-page-title: clamp(2.5rem, 6.4vw, 5.5rem);
+  --text-section-title: clamp(2.125rem, 4.6vw, 4rem);
+  --text-feature: clamp(2rem, 4vw, 3.5rem);
+  --text-card-title: clamp(1.5rem, 2.4vw, 2.125rem);
+  --text-quote: clamp(1.05rem, 1.5vw, 1.25rem);
+  --text-lede: clamp(1.0625rem, 1.5vw, 1.25rem);
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-key: 10px;
+  --radius-chip: 12px;
+  --radius-card: 16px;
+  --radius-panel: 20px;
+  --radius-card-lg: 24px;
+  --radius-stage: 32px;
+  --radius-pill: 9999px;
+
+  /* Breakpoints */
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 56.25rem;
+  --breakpoint-xl: 64rem;
+  --breakpoint-rail: 901px;
+  --breakpoint-compact: 760px;
+  --breakpoint-mobile: 700px;
+  --breakpoint-narrow: 480px;
+  --breakpoint-tiny: 380px;
+
+  /* Motion */
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 75ms;
+  --duration-state: 160ms;
+
+  /* Elevation */
+  --shadow-menu: 0 12px 32px rgba(23, 20, 15, 0.12);
+}
+
+/* Dark studio stage: overrides tokens for any section wearing .stage */
+.stage {
+  color-scheme: dark;
+  --color-paper: #12110f;
+  --color-surface: #161513;
+  --color-surface-card: #1c1a18;
+  --color-surface-raised: #262421;
+  --color-surface-well: #0f0e0c;
+  --color-ink: #efe9de;
+  --color-secondary: #b8b1a4;
+  --color-muted: #9a9387;
+  --color-line: rgba(239, 233, 222, 0.1);
+  --color-line-strong: rgba(239, 233, 222, 0.18);
+  --color-primary-soft: rgba(240, 75, 43, 0.16);
+  --color-accent: #ff6a49;
+  --color-signal-amber: #e5a93c;
+  --color-signal-green: #4cc38a;
+  color: var(--color-ink);
+  background: var(--color-paper);
+}

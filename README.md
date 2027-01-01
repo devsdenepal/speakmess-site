@@ -4,10 +4,10 @@ A four-page static website built with Vite and Tailwind CSS v4. It is intended f
 
 ## Pages
 
-- `index.html` — product landing page
-- `how-it-works.html` — product workflow
-- `privacy.html` — documented data and microphone behavior
-- `about.html` — project background and stack
+- `index.html`: product landing page
+- `how-it-works.html`: product workflow
+- `privacy.html`: documented data and microphone behavior
+- `about.html`: project background and stack
 
 ## Requirements
 
@@ -39,10 +39,13 @@ The production site is generated in `dist/`.
 
 The Vite config detects the GitHub repository name during Actions builds and sets the correct project-site base path. For a user/organization site (`owner.github.io`) it uses `/`.
 
-## Update the GitHub repository link
+## Site structure
 
-The current links point to `https://github.com/devsdenepal/SpeakMess`. Change that URL in `src/main.js` if the repository slug differs.
+- Page markup lives in `src/pages/` and shared header/footer in `src/components/layout.js`.
+- Client-side navigation, route titles, and descriptions live in `src/main.js`.
+- Design tokens live in `src/tokens.css`: Rubik type scale, warm bone and graphite palette, coral accent, 4px spacing scale, radii, durations, and breakpoints. Component styles live in `src/style.css`.
+- Scroll and timeline helpers are in `src/lib/animations.js` and `src/lib/voiceCanvas.js`.
 
-## Brand asset
+## Brand assets
 
-`src/assets/speakmess-logo.webp` is cropped from the supplied SpeakMess logo artwork.
+`src/assets/speakmess-logo.webp` is cropped from the supplied SpeakMess logo artwork. Real desktop app captures live alongside it in `src/assets/`.
